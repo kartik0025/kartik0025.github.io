@@ -15,7 +15,7 @@ params:
   env: production
   # goatcounter: "yourcode"   # register a free site at goatcounter.com, then put the subdomain here (e.g. "kartiksankhla") to turn on privacy-friendly analytics
   title: "Kartik Sankhla"
-  description: "M.Tech Cyber Security at NFSU, working in digital forensics and incident response: memory and filesystem forensics, malware analysis and Linux internals."
+  description: "Product security at ABB and digital forensics: secure boot, IEC 62443, memory and filesystem forensics, malware analysis and Linux internals."
   author: "Kartik Sankhla"
   images: ["og-image.png"]    # default social-share image (Open Graph / Twitter) for pages without their own
   defaultTheme: auto          # respects the visitor's light/dark preference
@@ -43,10 +43,11 @@ params:
   homeInfoParams:
     Title: "Kartik Sankhla"
     Content: >
-      M.Tech Cyber Security at NFSU, on an ISEA research fellowship.
-      Digital forensics and incident response are my core: memory and filesystem
-      forensics, malware analysis, and the Linux internals underneath them.
-      I write here about what I'm investigating and building.
+      Product Security Intern at ABB, working on secure boot and signed firmware
+      to IEC 62443. M.Tech Cyber Security at NFSU. Digital forensics and incident
+      response are my core: memory and filesystem forensics, malware analysis,
+      and the Linux internals underneath them. I write here about what I'm
+      investigating and building.
 
   socialIcons:
     - name: github

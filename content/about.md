@@ -8,24 +8,19 @@ ShowBreadCrumbs: false
 comments: false
 ---
 
-I'm Kartik Sankhla — I work in digital forensics and incident response (DFIR), with a Linux-systems
-core, currently doing an M.Tech in Cyber Security at the National Forensic Sciences University (NFSU),
-Gandhinagar, on an ISEA research fellowship.
+I'm Kartik Sankhla. I work in product security at ABB, and my background is digital forensics and incident response (DFIR).
 
-My focus is **DFIR**: digital forensics and incident response. I work across memory forensics,
-filesystem forensics (ext4/XFS/Btrfs/FAT32), malware analysis and reverse engineering, Android
-security, and the OT/ICS side of critical-infrastructure security. I've used Linux as my daily
-driver for over a decade, and most of my work lives close to the operating system.
+**Now.** Since August 2026 I've been a Product Security Intern in ABB's R&D in Bengaluru. I work on secure boot for industrial protection and control equipment: the chain of checks that makes a device run only firmware its manufacturer signed. In practice that means mapping IEC 62443-4-2 requirements onto mechanisms in the device, and working on secure boot and signed firmware on an Arm TrustZone microcontroller.
 
-Most of my research is hands-on Linux forensics: designing controlled, reproducible experiments
-to understand how systems behave under investigation, and building the tooling to support that
-analysis. Some of this work is currently under submission to a peer-reviewed venue — I'll write
-more about it here once it's published.
+**Before that, and still.** Forensics is where I started and what shapes how I work. I've written here about memory and filesystem forensics (ext3, FAT32), malware analysis, an intrusion reconstructed from Sysmon logs, Android app repackaging, and industrial-control case studies. The habit that carries over is the investigator's one: a claim is only as good as the bytes, logs or measurements behind it.
 
-I also led the architecture for a Government-of-India 5G disaster-response hackathon proposal
-(RAKSHAK-NTN), which was shortlisted at the national level.
+**Study.** I'm doing an M.Tech in Cyber Security at the National Forensic Sciences University (NFSU), Gandhinagar. From February to July 2026 I was a research fellow there under the ISEA programme, on a pre-registered Linux forensics research project. Before that, a B.Tech in ICT from DAU (formerly DA-IICT).
 
-This site is where I write up what I'm investigating and building.
+I also led the architecture for a Government-of-India 5G disaster-response hackathon proposal (RAKSHAK-NTN), which was shortlisted at the national level.
+
+I've used Linux as my daily system since 2013, and most of my work lives close to the operating system or below it.
+
+This site is where I write up what I'm investigating and building. Posts about my work at ABB only say what the company has cleared for publication.
 
 - GitHub: [github.com/kartik0025](https://github.com/kartik0025)
 - LinkedIn: [linkedin.com/in/kartik0025](https://linkedin.com/in/kartik0025)
