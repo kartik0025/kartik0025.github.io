@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#26303d"/><stop offset="1" stop-color="#1a212c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1150" cy="40" r="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fb923c" stop-opacity="0.22"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <text x="85" y="122" font-family="Menlo, DejaVu Sans Mono, monospace" font-size="26" font-weight="700" letter-spacing="3.5" fill="#38bdf8">DFIR · LINUX · FILESYSTEM</text>
+  <text x="1114" y="126" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="1" fill="#eef2f6">KS</text>
+  <text x="85" y="246" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="74" font-weight="700" fill="#f2f5f8">The file we</text>
+  <text x="85" y="344" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="74" font-weight="700" fill="#f2f5f8"><tspan fill="#fb923c">couldn&#x27;t</tspan> recover</text>
+  <rect x="85" y="392" width="149" height="6" rx="3" fill="#38bdf8"/>
+  <text x="85" y="461" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" fill="#9aa7b4">An ext3 deleted-file investigation</text>
+  <text x="85" y="565" font-family="Menlo, DejaVu Sans Mono, monospace" font-size="22" fill="#7f8c99">inodes · journal · istat · icat</text>
+  <text x="1114" y="565" text-anchor="end" font-family="Menlo, DejaVu Sans Mono, monospace" font-size="22" fill="#7f8c99">kartiksankhla.com</text>
+</svg>
