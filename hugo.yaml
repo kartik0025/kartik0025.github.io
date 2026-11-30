@@ -13,7 +13,7 @@ minify:
 
 params:
   env: production
-  # goatcounter: "yourcode"   # register a free site at goatcounter.com, then put the subdomain here (e.g. "kartiksankhla") to turn on privacy-friendly analytics
+  goatcounter: "kartiksankhla"   # privacy-friendly analytics, dashboard at kartiksankhla.goatcounter.com
   title: "Kartik Sankhla"
   description: "Product security at ABB and digital forensics: secure boot, IEC 62443, memory and filesystem forensics, malware analysis and Linux internals."
   author: "Kartik Sankhla"
